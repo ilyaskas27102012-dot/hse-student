@@ -1,0 +1,42 @@
+:root { font-family: Arial, Helvetica, sans-serif; color: #233047; background: #f3f5fa; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.65; }
+header, footer { background: #173b80; color: white; text-align: center; padding: 26px 16px; }
+header h1 { margin: 0; font-size: clamp(1.9rem, 5vw, 2.7rem); }
+header p, footer p { margin: 7px 0 0; }
+nav { display: flex; justify-content: center; gap: 25px; background: #e2eafa; padding: 14px; }
+a { color: #174b9b; }
+nav a { font-weight: bold; text-decoration: none; }
+nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+main { max-width: 900px; margin: 30px auto; padding: 0 16px; }
+section, article, aside { background: white; padding: 24px; margin-bottom: 20px; border-radius: 12px; box-shadow: 0 3px 14px #183d7012; }
+h2 { color: #173b80; margin-top: 0; }
+h3 { color: #294d88; }
+figure { margin: 18px 0; }
+figure img { width: 100%; height: auto; display: block; border-radius: 9px; }
+figcaption { font-size: .9rem; color: #667085; text-align: center; margin-top: 6px; }
+mark { background: #fff0b3; padding: 2px 4px; }
+.note { font-weight: bold; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+caption { font-weight: bold; padding-bottom: 8px; }
+th, td { border: 1px solid #cbd4e4; padding: 10px; text-align: left; }
+th { background: #e8eefb; }
+.day-column { background: #f5f8ff; }
+tfoot { font-style: italic; color: #53617b; }
+dt { font-weight: bold; margin-top: 10px; }
+dd { margin-left: 20px; }
+details { background: #f1f5ff; padding: 12px; border-radius: 8px; }
+summary { cursor: pointer; font-weight: bold; }
+.field { margin: 16px 0; }
+.field > label { display: block; font-weight: 600; margin-bottom: 6px; }
+.field > input:not([type="range"]), .field > select, .field > textarea { display: block; width: 100%; padding: 11px; border: 1px solid #aebbd0; border-radius: 7px; font: inherit; }
+.field > input[type="range"] { width: 100%; }
+fieldset { border: 1px solid #cbd4e4; border-radius: 8px; padding: 12px; }
+.choice { display: inline-flex; align-items: center; gap: 7px; margin: 8px 18px 8px 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+button { border: 0; background: #173b80; color: white; padding: 12px 20px; border-radius: 7px; cursor: pointer; font: inherit; }
+button:hover { background: #305db0; }
+button.secondary { background: #e2eafa; color: #173b80; }
+#result { color: #17613c; font-weight: bold; }
+@media (max-width: 600px) { section, article, aside { padding: 17px; } nav { gap: 16px; } }
