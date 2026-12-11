@@ -6,13 +6,18 @@
   <meta name="description" content="Демонстрационная форма обратной связи студента ВШЭ">
   <title>Обратная связь — Я студент ВШЭ</title>
   <link rel="stylesheet" href="style.css">
+<style>
+/* Внутренние стили: пример тега style */
+header h1 { letter-spacing: 1.5px; }
+.site-tagline { font-style: italic; }
+</style>
 </head>
-<body>
-  <header><h1>Обратная связь</h1><p>Вопросы об учёбе, математике и вкусных обедах</p></header>
-  <nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="contact.html" aria-current="page">Обратная связь</a></nav>
-  <main>
-    <section>
-      <h2>Напишите мне</h2>
+<body id="top">
+  <header class="site-header"><h1>Обратная связь</h1><p>Вопросы об учёбе, математике и вкусных обедах</p></header>
+  <nav id="site-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="contact.html" aria-current="page">Обратная связь</a></nav>
+  <main id="content" class="contact-layout">
+    <section class="contact-card">
+      <h2 style="text-transform: uppercase;">Напишите мне</h2>
       <p>Заполните поля ниже. <strong>Это учебная форма:</strong> данные никуда не отправляются.</p>
       <form id="feedback">
         <div class="field"><label for="name">Ваше имя *</label><input id="name" name="name" type="text" placeholder="Как вас зовут?" autocomplete="name" required></div>
@@ -29,9 +34,9 @@
       </form>
       <noscript><p>Для демонстрации обработки формы требуется JavaScript.</p></noscript>
     </section>
-    <aside><h2>Другой способ связи</h2><p>Можно вернуться на <a href="index.html">главную страницу</a> и узнать обо мне больше.</p></aside>
+    <aside class="contact-aside"><h2>Другой способ связи</h2><p>Можно вернуться на <a href="index.html">главную страницу</a> и узнать обо мне больше.</p></aside>
   </main>
-  <footer><p>2026 Я - студент ВШЭ</p></footer>
+  <footer class="site-footer"><a class="back-to-top" href="#top">Наверх ↑</a><p>2026 Я - студент ВШЭ</p></footer>
   <script src="script.js"></script>
 </body>
 </html>

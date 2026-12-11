@@ -6,22 +6,27 @@
   <meta name="description" content="Небольшой сайт о студенческой жизни в ВШЭ">
   <title>Я - студент ВШЭ</title>
   <link rel="stylesheet" href="style.css">
+<style>
+/* Внутренние стили: пример тега style */
+header h1 { letter-spacing: 1.5px; }
+.site-tagline { font-style: italic; }
+</style>
 </head>
-<body>
+<body id="top">
   <!-- Общая шапка сайта -->
-  <header><h1>Я - студент ВШЭ</h1><p>Моя учёба, интересы и студенческая жизнь</p></header>
-  <nav aria-label="Основная навигация"><a href="index.html" aria-current="page">Главная</a><a href="contact.html">Обратная связь</a></nav>
-  <main>
-    <section>
+  <header class="site-header"><h1>Я - студент ВШЭ</h1><p>Моя учёба, интересы и студенческая жизнь</p></header>
+  <nav id="site-nav" aria-label="Основная навигация"><a href="index.html" aria-current="page">Главная</a><a href="contact.html">Обратная связь</a></nav>
+  <main id="content">
+    <section class="intro-card">
       <h2>Обо мне</h2>
       <p>Привет! Я учусь в <strong>НИУ ВШЭ</strong>. Мне интересны <em>математика</em>, программирование, поесть и поспать.<br>Особенно приятно, когда всё это удаётся совместить.</p>
-      <figure><img src="hse.svg" alt="Иллюстрация университета с надписью ВШЭ" width="800" height="320"><figcaption>Мой университет — НИУ ВШЭ (авторская иллюстрация)</figcaption></figure>
-      <p>Мой девиз: <mark>сначала поесть, потом подумать</mark>. Учёба продолжается и в <time datetime="2026">2026 году</time>.</p>
+      <figure class="hero-figure"><img src="hse.svg" alt="Синий круг" width="220" height="220"><figcaption>Мой университет — НИУ ВШЭ. А это просто синий круг.</figcaption></figure>
+      <p class="motto" style="font-weight: 600;">Мой девиз: <mark>сначала поесть, потом подумать</mark>. Учёба продолжается и в <time datetime="2026">2026 году</time>.</p>
     </section>
-    <article>
+    <article class="hobbies-card">
       <h2>Мои любимые занятия</h2>
-      <ul><li>Есть</li><li>Спать</li><li>И ещё раз есть</li></ul>
-      <h3>Идеальный план на выходной</h3>
+      <ul class="activities"><li>Есть</li><li>Спать</li><li>И ещё раз есть</li></ul>
+      <h3 style="text-decoration: underline;">Идеальный план на выходной</h3>
       <ol><li>Позавтракать</li><li>Выспаться</li><li>Вспомнить про домашнее задание</li></ol>
       <details><summary>А как же учёба?</summary><p>Конечно, учёба тоже важна! Особенно когда дедлайн уже завтра.</p></details>
     </article>
@@ -37,8 +42,8 @@
       <h3>Небольшой словарь</h3>
       <dl><dt>EDA</dt><dd>Exploratory Data Analysis — разведочный анализ данных.</dd><dt>Дедлайн</dt><dd>Момент, когда мотивация резко возрастает.</dd></dl>
     </section>
-    <aside><h2>Очень полезная ссылка</h2><p>Посетите <a href="https://www.hse.ru/" target="_blank" rel="noopener noreferrer">официальный сайт ВШЭ</a>.</p><hr><p><span class="note">P. S.</span> А ещё можно <a href="contact.html">написать мне</a>.</p></aside>
+    <aside class="useful-link"><h2>Очень полезная ссылка</h2><p>Посетите <a href="https://www.hse.ru/" target="_blank" rel="noopener noreferrer">официальный сайт ВШЭ</a>.</p><hr><p><span class="note">P. S.</span> А ещё можно <a href="contact.html">написать мне</a>.</p></aside>
   </main>
-  <footer><p>2026 Я - студент ВШЭ</p></footer>
+  <footer class="site-footer"><a class="back-to-top" href="#top">Наверх ↑</a><p>2026 Я - студент ВШЭ</p></footer>
 </body>
 </html>
