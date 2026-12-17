@@ -1,0 +1,16 @@
+/* Дополнение к стилям ДЗ 2 */
+#map{height:360px;width:100%;border-radius:12px;overflow:hidden;border:1px solid #cbd5e1}
+.map-caption{font-size:.85rem;color:#64748b}
+.chat{border:1px solid #d5dfef;border-radius:12px;overflow:hidden;background:#f8faff}
+.chat-messages{height:310px;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:12px}
+.bubble{max-width:82%;padding:10px 14px;border-radius:15px;overflow-wrap:anywhere}
+.bubble.bot{align-self:flex-start;background:#e0e9fb;color:#173b80}
+.bubble.me{align-self:flex-end;background:#2563eb;color:white}
+.bubble audio{max-width:100%;width:230px;display:block}
+.chat-form{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-top:1px solid #d5dfef}
+.chat-form input{flex:1 1 190px;min-width:0;padding:10px;border:1px solid #aabbd5;border-radius:8px}
+.chat-form button{border:0;border-radius:8px;background:#173b80;color:white;padding:10px 14px;cursor:pointer}
+.chat-form button.secondary{background:#526680}
+.record-status{padding:0 12px;margin:0 0 10px;font-size:.9rem;color:#526680}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:520px){#map{height:290px}.chat-messages{height:270px}.chat-form button{flex:1}}
